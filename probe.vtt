@@ -1,0 +1,186 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.913
+Dreißig Rechnungen als PDF, alle
+mit Namen wie Scan oder Download.
+
+00:00:05.100 --> 00:00:07.400
+Und das Steuerbüro will eine Liste.
+
+00:00:07.587 --> 00:00:11.668
+In dieser Lektion liest Claude jede
+Rechnung, benennt sie sinnvoll um und baut
+
+00:00:11.688 --> 00:00:13.375
+dir die Excel-Tabelle mit Summen.
+
+00:00:14.824 --> 00:00:16.574
+So sieht eine der Rechnungen aus:
+
+00:00:16.762 --> 00:00:22.011
+Lieferant, Rechnungsnummer, Datum,
+Netto, Mehrwertsteuer und Gesamtbetrag.
+
+00:00:22.249 --> 00:00:26.149
+Die Firmen sind erfunden, aber
+genau so sehen echte Rechnungen aus.
+
+00:00:28.642 --> 00:00:30.054
+Das ist der Auftrag.
+
+00:00:30.280 --> 00:00:33.092
+Du sagst Claude genau,
+welche Spalten du willst.
+
+00:00:33.280 --> 00:00:35.217
+Und ein Satz ist besonders wertvoll:
+
+00:00:35.555 --> 00:00:39.204
+Prüfe, ob Netto plus Mehrwertsteuer
+den Bruttobetrag ergibt.
+
+00:00:39.392 --> 00:00:41.730
+So fallen Lesefehler sofort auf.
+
+00:00:43.234 --> 00:00:44.984
+Und das ist das Ergebnis.
+
+00:00:45.172 --> 00:00:49.834
+Alle dreißig Rechnungen, sortiert nach
+Datum, mit Kategorie und Beträgen.
+
+00:00:50.022 --> 00:00:51.009
+Unten die Summe:
+
+00:00:51.172 --> 00:00:54.859
+3.705 Euro und 46 Cent brutto.
+
+00:00:55.046 --> 00:00:56.622
+Und die Rechenprüfung?
+
+00:00:56.809 --> 00:00:59.109
+Dreißig von dreißig Zeilen stimmen.
+
+00:01:02.560 --> 00:01:05.222
+Auch die Dateien selbst
+sind jetzt aufgeräumt.
+
+00:01:05.410 --> 00:01:07.922
+Vorher hießen sie Scan oder Download.
+
+00:01:08.160 --> 00:01:11.510
+Jetzt stehen im Namen Datum,
+Lieferant und Betrag.
+
+00:01:11.697 --> 00:01:14.648
+Und jede Rechnung liegt im
+Ordner ihrer Kategorie.
+
+00:01:16.096 --> 00:01:17.771
+Schauen wir in die Datei.
+
+00:01:18.009 --> 00:01:21.809
+Das erste Blatt enthält alle
+Belege, mit Filter und Summenzeile.
+
+00:01:21.996 --> 00:01:25.921
+Das zweite Blatt fasst nach Kategorie
+zusammen, mit einem Diagramm.
+
+00:01:26.108 --> 00:01:29.434
+Und zu jeder Zeile stehen der
+alte und der neue Dateiname.
+
+00:01:29.621 --> 00:01:32.059
+So findest du jeden Beleg sofort wieder.
+
+00:01:33.496 --> 00:01:35.634
+Und wenn du noch eine Spalte brauchst?
+
+00:01:35.821 --> 00:01:37.084
+Dann genügt ein Satz:
+
+00:01:37.259 --> 00:01:42.509
+Füge eine Spalte Kostenstelle hinzu, mit
+Büro, Fahrzeug, Werbung oder Betrieb.
+
+00:01:42.696 --> 00:01:47.184
+Claude ordnet alle dreißig Belege zu und
+rechnet die Summe pro Kostenstelle aus.
+
+00:01:47.371 --> 00:01:50.596
+Nur bei der Bewirtung war die
+Zuordnung nicht eindeutig.
+
+00:01:50.784 --> 00:01:53.871
+Deshalb ist sie gelb
+markiert, und du entscheidest.
+
+00:01:55.362 --> 00:01:57.112
+So sieht die neue Datei aus.
+
+00:01:57.350 --> 00:02:01.562
+Die Spalte Kostenstelle ist dazugekommen,
+und rechts stehen die Summen.
+
+00:02:01.750 --> 00:02:04.387
+Ein schneller Test zeigt,
+dass nichts verloren ging:
+
+00:02:04.825 --> 00:02:10.412
+Die vier Kostenstellen ergeben zusammen
+wieder genau 3.705 Euro und 46 Cent.
+
+00:02:10.600 --> 00:02:14.862
+Und deine erste Datei bleibt unverändert,
+denn Claude legt eine neue an.
+
+00:02:18.312 --> 00:02:19.475
+Noch ein Beispiel:
+
+00:02:19.762 --> 00:02:22.625
+Gib mir nur die Bewirtungen
+als Liste fürs Steuerbüro.
+
+00:02:22.812 --> 00:02:27.667
+Claude findet zwei Belege vom Gasthaus
+Zur Linde, zusammen 290 Euro und
+
+00:02:27.687 --> 00:02:31.362
+74 Cent. Eine Spalte
+lässt Claude bewusst leer:
+
+00:02:31.587 --> 00:02:33.050
+Anlass und Teilnehmer.
+
+00:02:33.237 --> 00:02:37.612
+Das braucht das Steuerbüro bei Bewirtungen,
+aber es steht nicht auf der Rechnung.
+
+00:02:37.800 --> 00:02:39.625
+Also trägst du es selbst ein.
+
+00:02:41.064 --> 00:02:42.289
+Der typische Fehler:
+
+00:02:42.664 --> 00:02:44.214
+der Liste blind vertrauen.
+
+00:02:44.402 --> 00:02:48.514
+Gerade bei schlecht gescannten Rechnungen
+kann ein Betrag falsch gelesen werden.
+
+00:02:48.702 --> 00:02:52.827
+Prüfe deshalb immer drei Rechnungen
+stichprobenartig gegen das Original.
+
+00:02:54.302 --> 00:02:55.377
+Fassen wir zusammen:
+
+00:02:55.802 --> 00:02:59.502
+Aus dreißig PDFs wird in einem
+Schritt eine geprüfte Excel-Liste.
+
+00:02:59.739 --> 00:03:02.764
+In der nächsten Lektion kümmern
+wir uns um dein Postfach.
